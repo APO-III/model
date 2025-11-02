@@ -1,0 +1,25 @@
+# Core dependencies
+numpy
+pandas
+opencv-python
+mediapipe
+
+# Deep Learning
+tensorflow
+# o si tienes GPU:
+# tensorflow[with-CUDA]
+
+# Visualization
+matplotlib
+seaborn
+plotly
+
+# Utilities
+scikit-learn
+tqdm
+pyyaml
+joblib
+
+# Jupyter (opcional)
+jupyter
+ipywidgets

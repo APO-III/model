@@ -1,0 +1,17 @@
+[
+  {
+    "feature_1": "angle_left_knee",
+    "feature_2": "angle_right_knee",
+    "correlation": 0.9190655681969517
+  },
+  {
+    "feature_1": "angle_left_elbow",
+    "feature_2": "angle_right_elbow",
+    "correlation": 0.9190526847924714
+  },
+  {
+    "feature_1": "stride_length",
+    "feature_2": "step_length_ratio",
+    "correlation": 1.0
+  }
+]
